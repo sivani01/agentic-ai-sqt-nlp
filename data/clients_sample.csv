@@ -1,0 +1,4 @@
+client_name,address_line,zipcode,city,state,country,is_primary,source
+Rahul,11 FC Road Pune,411004,Pune,Maharashtra,India,true,csv_seed
+Anita,77 Bandra West Mumbai,400050,Mumbai,Maharashtra,India,true,csv_seed
+SIVANi,Jaya Lakshmi Towers Hyderabad,500081,Hyderabad,Telangana,India,true,csv_seed

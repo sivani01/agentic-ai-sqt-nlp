@@ -1,0 +1,15 @@
+.git
+.gitignore
+venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.log
+.env
+.cache
+.pytest_cache
+.DS_Store
+backup_postgres.sql
+tests
+README_DB_MAINTENANCE.md

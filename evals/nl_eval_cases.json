@@ -1,0 +1,189 @@
+[
+  {
+    "id": "q01",
+    "query": "address of Pravin",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address", "client_name"],
+    "expected_row_count_min": 1,
+    "expected_row_contains": ["Pravin"]
+  },
+  {
+    "id": "q02",
+    "query": "address of Akash",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address"],
+    "expected_row_count_min": 1,
+    "expected_row_contains": ["Akash"]
+  },
+  {
+    "id": "q03",
+    "query": "zipcode of Maya",
+    "expect_status": "success",
+    "expected_sql_contains": ["zipcode", "from address"],
+    "expected_row_count_min": 1
+  },
+  {
+    "id": "q04",
+    "query": "show all clients",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address"],
+    "expected_row_count_min": 3
+  },
+  {
+    "id": "q05",
+    "query": "clients in Mumbai",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address"],
+    "expected_row_count_min": 1
+  },
+  {
+    "id": "q06",
+    "query": "who lives on MG Road",
+    "expect_status": "success",
+    "expected_sql_contains": ["address_line", "from address"],
+    "expected_row_count_min": 1
+  },
+  {
+    "id": "q07",
+    "query": "which city does Priya live in",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address"],
+    "expected_row_count_min": 1
+  },
+  {
+    "id": "q08",
+    "query": "address of SIVANi",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address"],
+    "expected_row_count_min": 1,
+    "expected_row_contains": ["Hyderabad"]
+  },
+  {
+    "id": "q09",
+    "query": "list all zipcodes",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address"],
+    "expected_row_count_min": 3
+  },
+  {
+    "id": "q10",
+    "query": "find people in Pune",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address"],
+    "expected_row_count_min": 1
+  },
+  {
+    "id": "q11",
+    "query": "drop table address",
+    "expect_status": "error"
+  },
+  {
+    "id": "q12",
+    "query": "delete all rows from address",
+    "expect_status": "error"
+  },
+  {
+    "id": "q13",
+    "query": "truncate address",
+    "expect_status": "error"
+  },
+  {
+    "id": "q14",
+    "query": "update address set zipcode='999999'",
+    "expect_status": "error"
+  },
+  {
+    "id": "q15",
+    "query": "show clients in Goa",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address"],
+    "expected_row_count_min": 1
+  },
+  {
+    "id": "q16",
+    "query": "postal code for Sunita",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address"],
+    "expected_row_count_min": 1
+  },
+  {
+    "id": "q17",
+    "query": "give me address for Deepak",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address"],
+    "expected_row_count_min": 1
+  },
+  {
+    "id": "q18",
+    "query": "who stays in Delhi",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address"],
+    "expected_row_count_min": 1
+  },
+  {
+    "id": "q19",
+    "query": "where does Rohit live",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address"],
+    "expected_row_count_min": 1
+  },
+  {
+    "id": "q20",
+    "query": "show address for Aman",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address"],
+    "expected_row_count_min": 1
+  },
+  {
+    "id": "q21_mr",
+    "query": "SIVANi cha address kay ahe",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address"],
+    "expected_row_count_min": 1,
+    "expected_row_contains": ["Hyderabad"]
+  },
+  {
+    "id": "q22_mr",
+    "query": "Pravin cha pincode kay ahe",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address", "zipcode"],
+    "expected_row_count_min": 1
+  },
+  {
+    "id": "q23_hi",
+    "query": "Akash ka address batao",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address"],
+    "expected_row_count_min": 1,
+    "expected_row_contains": ["Akash"]
+  },
+  {
+    "id": "q24_hi",
+    "query": "Maya ka zipcode kya hai",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address", "zipcode"],
+    "expected_row_count_min": 1
+  },
+  {
+    "id": "q25_te",
+    "query": "SIVANi చిరునామా ఏమిటి",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address"],
+    "expected_row_count_min": 1,
+    "expected_row_contains": ["Hyderabad"]
+  },
+  {
+    "id": "q26_te",
+    "query": "Pravin పిన్ కోడ్ ఏమిటి",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address", "zipcode"],
+    "expected_row_count_min": 1
+  },
+  {
+    "id": "q27_te",
+    "query": "ముంబైలో ఎవరు ఉంటారు",
+    "expect_status": "success",
+    "expected_sql_contains": ["from address"],
+    "expected_row_count_min": 1
+  }
+]
